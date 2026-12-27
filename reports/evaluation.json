@@ -1,0 +1,289 @@
+{
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "modes": {
+    "rules": {
+      "precision": {
+        "mean": 0.841,
+        "std": 0.024
+      },
+      "recall": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "f1": {
+        "mean": 0.913,
+        "std": 0.014
+      },
+      "false_alarms": {
+        "mean": 5.8,
+        "std": 1.327
+      },
+      "false_alarms_per_day": {
+        "mean": 0.832,
+        "std": 0.192
+      },
+      "event_precision": {
+        "mean": 0.966,
+        "std": 0.008
+      },
+      "event_recall": {
+        "mean": 0.992,
+        "std": 0.004
+      },
+      "event_f1": {
+        "mean": 0.979,
+        "std": 0.004
+      },
+      "median_delay_s": {
+        "mean": 15.023,
+        "std": 0.712
+      },
+      "per_attack_type": {
+        "brute_force": {
+          "attacks": 20,
+          "detected": 20,
+          "recall": 1.0
+        },
+        "distributed_brute_force": {
+          "attacks": 15,
+          "detected": 15,
+          "recall": 1.0
+        },
+        "impossible_travel": {
+          "attacks": 20,
+          "detected": 20,
+          "recall": 1.0
+        },
+        "low_and_slow": {
+          "attacks": 15,
+          "detected": 15,
+          "recall": 1.0
+        },
+        "offhours_takeover": {
+          "attacks": 20,
+          "detected": 20,
+          "recall": 1.0
+        },
+        "password_spraying": {
+          "attacks": 15,
+          "detected": 15,
+          "recall": 1.0
+        }
+      }
+    },
+    "ml": {
+      "precision": {
+        "mean": 0.688,
+        "std": 0.065
+      },
+      "recall": {
+        "mean": 0.686,
+        "std": 0.078
+      },
+      "f1": {
+        "mean": 0.686,
+        "std": 0.064
+      },
+      "false_alarms": {
+        "mean": 7.8,
+        "std": 1.327
+      },
+      "false_alarms_per_day": {
+        "mean": 1.118,
+        "std": 0.19
+      },
+      "event_precision": {
+        "mean": 0.926,
+        "std": 0.045
+      },
+      "event_recall": {
+        "mean": 0.595,
+        "std": 0.204
+      },
+      "event_f1": {
+        "mean": 0.704,
+        "std": 0.198
+      },
+      "median_delay_s": {
+        "mean": 24.964,
+        "std": 12.252
+      },
+      "per_attack_type": {
+        "brute_force": {
+          "attacks": 20,
+          "detected": 17,
+          "recall": 0.85
+        },
+        "distributed_brute_force": {
+          "attacks": 15,
+          "detected": 2,
+          "recall": 0.133
+        },
+        "impossible_travel": {
+          "attacks": 20,
+          "detected": 18,
+          "recall": 0.9
+        },
+        "low_and_slow": {
+          "attacks": 15,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "offhours_takeover": {
+          "attacks": 20,
+          "detected": 20,
+          "recall": 1.0
+        },
+        "password_spraying": {
+          "attacks": 15,
+          "detected": 15,
+          "recall": 1.0
+        }
+      }
+    },
+    "hybrid": {
+      "precision": {
+        "mean": 0.768,
+        "std": 0.021
+      },
+      "recall": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "f1": {
+        "mean": 0.869,
+        "std": 0.014
+      },
+      "false_alarms": {
+        "mean": 9.2,
+        "std": 0.748
+      },
+      "false_alarms_per_day": {
+        "mean": 1.318,
+        "std": 0.105
+      },
+      "event_precision": {
+        "mean": 0.956,
+        "std": 0.003
+      },
+      "event_recall": {
+        "mean": 0.992,
+        "std": 0.003
+      },
+      "event_f1": {
+        "mean": 0.974,
+        "std": 0.002
+      },
+      "median_delay_s": {
+        "mean": 15.023,
+        "std": 0.712
+      },
+      "per_attack_type": {
+        "brute_force": {
+          "attacks": 20,
+          "detected": 20,
+          "recall": 1.0
+        },
+        "distributed_brute_force": {
+          "attacks": 15,
+          "detected": 15,
+          "recall": 1.0
+        },
+        "impossible_travel": {
+          "attacks": 20,
+          "detected": 20,
+          "recall": 1.0
+        },
+        "low_and_slow": {
+          "attacks": 15,
+          "detected": 15,
+          "recall": 1.0
+        },
+        "offhours_takeover": {
+          "attacks": 20,
+          "detected": 20,
+          "recall": 1.0
+        },
+        "password_spraying": {
+          "attacks": 15,
+          "detected": 15,
+          "recall": 1.0
+        }
+      }
+    }
+  },
+  "scenarios": {
+    "brute_force": {
+      "attacks": 25,
+      "detected": 25,
+      "recall": 1.0,
+      "precision": 0.508,
+      "false_alarms": 56,
+      "median_delay_s": 7.5018329999999995
+    },
+    "password_spraying": {
+      "attacks": 25,
+      "detected": 25,
+      "recall": 1.0,
+      "precision": 0.41,
+      "false_alarms": 57,
+      "median_delay_s": 54.169828
+    },
+    "distributed_brute_force": {
+      "attacks": 25,
+      "detected": 25,
+      "recall": 1.0,
+      "precision": 0.42,
+      "false_alarms": 57,
+      "median_delay_s": 70.95086
+    },
+    "impossible_travel": {
+      "attacks": 25,
+      "detected": 25,
+      "recall": 1.0,
+      "precision": 0.356,
+      "false_alarms": 56,
+      "median_delay_s": 0.0
+    },
+    "offhours_takeover": {
+      "attacks": 25,
+      "detected": 25,
+      "recall": 1.0,
+      "precision": 0.389,
+      "false_alarms": 56,
+      "median_delay_s": 0.0
+    },
+    "low_and_slow": {
+      "attacks": 25,
+      "detected": 25,
+      "recall": 1.0,
+      "precision": 0.315,
+      "false_alarms": 57,
+      "median_delay_s": 10825.691062
+    }
+  },
+  "benign_only": {
+    "by_rule": {
+      "R5": 11,
+      "R6": 9,
+      "ML2": 26,
+      "R1": 5,
+      "R4": 1,
+      "ML1": 2
+    },
+    "false_alarms_per_seed": [
+      10,
+      14,
+      8,
+      13,
+      9
+    ],
+    "mean_false_alarms_per_day": 1.55
+  }
+}

@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+.pytest_cache/
+data/
+*.db
+*.log
+!sample_ssh.log
+.streamlit/secrets.toml

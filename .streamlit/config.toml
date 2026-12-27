@@ -1,0 +1,13 @@
+[server]
+address = "localhost"   # no login yet, so do not expose on the network
+maxUploadSize = 10      # MB
+[client]
+showErrorDetails = "none"
+[browser]
+gatherUsageStats = false
+[theme]
+base = "dark"
+primaryColor = "#4da3ff"
+backgroundColor = "#101a2b"
+secondaryBackgroundColor = "#19263b"
+textColor = "#e6edf7"
