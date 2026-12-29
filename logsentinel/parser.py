@@ -23,7 +23,7 @@ COLUMNS = ["event_id", "timestamp", "host", "service", "user", "src_ip", "countr
 
 _KV = re.compile(r"(\w+)=(\S+)")
 _SSH = re.compile(
-    r"^(?P<mon>[A-Z][a-z]{2})\s+(?P<day>\d{1,2})\s+(?P<time>\d\d:\d\d:\d\d)\s+(?P<host>\S+)\s+sshd\[\d+\]:\s+"
+    r"^(?P<mon>[A-Z][a-z]{2})\s+(?P<day>\d{1,2})\s+(?P<time>\d\d:\d\d:\d\d)\s+(?P<host>\S+)\s+sshd(?:-session)?\[\d+\]:\s+"
     r"(?:(?P<fail>Failed (?:password|publickey) for (?P<inv>invalid user )?(?P<fuser>.+) from (?P<fip>\S+) port \d+(?: ssh\d)?\s*$)"
     r"|(?P<ok>Accepted (?P<meth>\w+) for (?P<ouser>\S+) from (?P<oip>\S+) port \d+))"
 )

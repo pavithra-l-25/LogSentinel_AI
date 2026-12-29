@@ -103,7 +103,7 @@ I generated SSH logins on my own Kali Linux virtual machine and uploaded the log
 | 16 failed logins, then a success | 2 alerts: 1 high (success after failures), 1 medium |
 
 Lesson: allowing more mistakes from a familiar IP reduces false alarms but can miss a small attack from that device.
-Before upload, I renamed `sshd-session` to `sshd` in the Kali log.
+The parser now reads both `sshd` and `sshd-session` lines. (For the tests above, I renamed them by hand.)
 
 ## Limitations
 - Benchmark data is synthetic, and the rules and attacks share one author, so 100% recall is optimistic.
